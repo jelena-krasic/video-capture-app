@@ -10,9 +10,6 @@ A React application that captures photos from your camera with a countdown timer
 -  Modern, responsive UI
 -  Mobile-friendly
 
-## Demo
-<iframe src="https://drive.google.com/file/d/1gObLQMwGE1VSp0H6TgsdHd2YxnnG-nZY/preview" width="640" height="480" allow="autoplay"></iframe>
-
 ## Prerequisites
 
 - Node.js (version 20.19+ or 22.12+)
