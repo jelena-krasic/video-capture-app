@@ -1,0 +1,131 @@
+.container {
+  position: relative;
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid var(--color-border);
+}
+
+.video {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #000;
+}
+
+.hiddenCanvas {
+  display: none;
+}
+
+.errorState {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  background: var(--color-error-bg);
+  border: 1px solid var(--color-error);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+}
+
+.errorIcon {
+  font-size: 1.25rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.errorMessage {
+  margin: 0;
+  color: var(--color-error);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.number {
+  font-size: 5rem;
+  font-weight: 700;
+  color: var(--color-countdown);
+  text-shadow:
+    0 0 20px rgba(251, 191, 36, 0.6),
+    0 0 40px rgba(251, 191, 36, 0.4),
+    0 4px 8px rgba(0, 0, 0, 0.5);
+  animation: pulse 1s ease-in-out infinite;
+}
+
+.loadingMessage {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  font-weight: 500;
+
+}
+
+.loadingState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  padding: 3rem 2rem;
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-soft);
+}
+
+.stoppedState {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 2rem;
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 1rem;
+}
+
+@keyframes pulse {
+
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  50% {
+    transform: scale(1.1);
+    opacity: 0.8;
+  }
+}
+
+@media (max-width: 480px) {
+  .errorState {
+    padding: 1rem;
+  }
+
+  .errorMessage {
+    font-size: 0.875rem;
+  }
+
+  .number {
+    font-size: 3.5rem;
+  }
+
+  .stoppedState {
+    padding: 2rem 1rem;
+    font-size: 0.9375rem;
+  }
+}
